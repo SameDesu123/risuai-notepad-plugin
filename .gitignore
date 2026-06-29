@@ -1,0 +1,24 @@
+# Build outputs
+/build/
+/dist/
+/out/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Packages
+*.zip
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
